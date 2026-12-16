@@ -77,10 +77,10 @@ Deeper detail: `API_NOTES.md` (configurator API map) and `plan/Inventory_Autopil
 
 ## Set up on another computer (Mac or Windows)
 
-1. Unzip `inventory-autopilot-<date>.zip` anywhere.
+1. Get the code: `git clone https://github.com/UtkarshTiwariConvrse/inventory-autopilot.git` (private: ask Utkarsh for access), or unzip `inventory-autopilot-<date>.zip`.
 2. Install Python 3.11+, Google Chrome and Claude Code (run `claude` once and sign in).
 3. Windows: `powershell -ExecutionPolicy Bypass -File .\setup_windows.ps1`  ·  Mac: `bash setup_mac.sh`
 4. Open `.env.local` and type your own staging email and password.
 5. Run `python engine/doctor.py` (Mac: `python3`) until everything says OK.
 6. In Claude Code type `/inventory-autopilot` and hand over the files.
-To make a new zip after changes: `python make_package.py`.
+To update later: `git pull` in that folder (then run the setup script again if requirements changed).
