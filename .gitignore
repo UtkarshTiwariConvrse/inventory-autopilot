@@ -1,0 +1,11 @@
+# logins (each person types their own)
+.env*
+!.env.local.example
+# project data, backups, logs, screenshots
+work/
+# caches and leftovers
+__pycache__/
+*.pyc
+.playwright-mcp/
+templates/_old/
+3)
